@@ -1,0 +1,19 @@
+.has-badge {
+  position: relative;
+  display: inline-block;
+}
+
+.has-badge::after {
+  content: attr(data-count);
+  position: absolute;
+
+  background: red;
+
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1;
+  text-align: center;
+  padding: 2px 4px;
+  border-radius: 50%;
+}
